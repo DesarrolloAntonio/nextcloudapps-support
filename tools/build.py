@@ -79,6 +79,7 @@ def head_block(site, page, base):
             "installUrl": site["play_url"],
             "downloadUrl": site["play_url"],
             "isAccessibleForFree": True,
+            "license": "https://www.gnu.org/licenses/gpl-3.0.html",
             "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR"},
         }
         text = json.dumps(data, indent=2, ensure_ascii=False).replace("</", "<\\/")

@@ -14,9 +14,9 @@
       "file": "index.html",
       "title": "Apps for Nextcloud: Deck, Notes, News and Bookmarks on Android",
       "og_title": "Apps for Nextcloud",
-      "description": "Deck, Notes, News and Bookmarks for your Nextcloud, in one Android app. Works offline, and your data goes only to your server. Free, no ads, no tracking.",
+      "description": "Deck, Notes, News and Bookmarks for your Nextcloud, in one Android app. Works offline, and your data goes only to your server. Free and open source, no ads.",
       "software_application": true,
-      "lastmod": "2026-11-18"
+      "lastmod": "2026-12-24"
     },
     {
       "path": "faq/",
@@ -24,7 +24,7 @@
       "title": "FAQ · Apps for Nextcloud",
       "og_title": "Apps for Nextcloud: questions and answers",
       "description": "Is Apps for Nextcloud official? Does it work offline? What does it need, and what does it do with your data? Short answers about the Android app.",
-      "lastmod": "2026-11-18"
+      "lastmod": "2026-12-24"
     },
     {
       "path": "press/",
@@ -32,7 +32,7 @@
       "title": "Press kit · Apps for Nextcloud",
       "og_title": "Apps for Nextcloud: press kit",
       "description": "Press kit for Apps for Nextcloud: a short description in English, German and Spanish, the fact sheet, the app icon, the feature graphic and screenshots.",
-      "lastmod": "2026-11-18"
+      "lastmod": "2026-12-24"
     },
     { "path": "help/", "lastmod": "2026-11-07" },
     { "path": "privacy/", "lastmod": "2026-09-29" }
