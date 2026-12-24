@@ -23,41 +23,37 @@
 <meta name="twitter:image" content="https://nextcloudapps.desarrollodroide.es/assets/img/og.jpg">
 <meta name="twitter:image:alt" content="Apps for Nextcloud: Deck, Notes, News and Bookmarks, native and offline.">
 <!-- site-head:end -->
-<meta name="theme-color" content="#FFF1EA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1B1311" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#BD4017">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/roboto-flex-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-<script>document.documentElement.classList.add("js");try{var a=localStorage.getItem("afn-accent");if(/^(coral|gold|sage|sky|lilac|rose)$/.test(a))document.documentElement.dataset.accent=a}catch(e){}</script>
+<script>document.documentElement.classList.add("js");try{var a=localStorage.getItem("afn-accent");if(/^(rose|violet|ocean|jade|olive)$/.test(a))document.documentElement.dataset.accent=a}catch(e){}</script>
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="blobs" aria-hidden="true"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="../"><img src="../assets/img/icon-96.png" width="36" height="36" alt=""><span>Apps for Nextcloud</span></a>
-    <nav class="site-nav" aria-label="Main">
-      <a class="wide" href="../#apps">The apps</a>
-      <a class="wide" href="../#self-hosted">Self-hosted</a>
-      <a href="./" aria-current="page">FAQ</a>
-      <a href="../help/">Help</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-  <div class="wrap">
-    <div class="page-head">
-      <span class="chip">FAQ</span>
+<div class="page-band">
+    <svg class="morph" viewBox="0 0 100 100" data-shapes="sunny,cookie,flower" data-spin="5" aria-hidden="true"><path fill="currentColor"/></svg>
+    <header class="site-header wrap">
+      <a class="brand" href="../"><img src="../assets/img/icon-96.png" width="40" height="40" alt=""><span>Apps for Nextcloud</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="wide" href="../#self-hosted">Self-hosted</a>
+        <a href="./" aria-current="page">FAQ</a>
+        <a href="../help/">Help</a>
+        <a class="wide" href="https://github.com/DesarrolloAntonio/apps-for-nextcloud">GitHub</a>
+      </nav>
+    </header>
+    <div class="wrap page-head">
       <h1>Questions and answers</h1>
       <p>Short answers about Apps for Nextcloud. For step-by-step fixes, see the <a href="../help/">help page</a>.</p>
     </div>
+</div>
 
+<main id="main">
+  <div class="wrap page-body">
     <div class="faq">
       <section class="qa" aria-labelledby="official">
         <h2 id="official">Is this an official Nextcloud app?</h2>
@@ -129,6 +125,7 @@
   <div class="wrap">
     <nav aria-label="Footer">
       <a href="../">Home</a>
+      <a href="./" aria-current="page">FAQ</a>
       <a href="../help/">Help</a>
       <a href="../privacy/">Privacy</a>
       <a href="../press/">Press</a>
