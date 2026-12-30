@@ -31,7 +31,7 @@ those pages are also edited in `site.json`. Every other link is relative.
   JavaScript, or with reduced motion, the pages still show everything.
 - `assets/img/` — screenshots (WebP; the `-s` ones are for phones), the Open Graph image and Google's Play
   badge (unmodified). The cover pictures of the cards are CC0 photos from StockSnap; the pictures of the
-  articles are from NASA Image of the Day.
+  articles are from NASA Image of the Day. The photos of the trip are from Unsplash (Lisbon and Sintra) and StockSnap.
 - `assets/press/` — full-size images, GIFs and promo video. After changing a file, rebuild the zip (and
   update the sizes on the page):
   `cd assets/press && rm apps-for-nextcloud-press-kit.zip && zip -X apps-for-nextcloud-press-kit.zip *.png *.gif *.mp4`

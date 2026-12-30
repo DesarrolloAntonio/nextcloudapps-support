@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apps for Nextcloud · Privacy Policy</title>
-<meta name="description" content="Privacy policy of Apps for Nextcloud: your data travels only between your device and the Nextcloud server you choose. No analytics, no advertising, no tracking.">
+<meta name="description" content="Privacy policy of Apps for Nextcloud: your content goes only to the Nextcloud server you choose. No analytics, no advertising, no tracking.">
 <meta name="theme-color" content="#BD4017">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
@@ -30,7 +30,7 @@
     </header>
     <div class="wrap page-head">
       <h1>Privacy policy</h1>
-      <p>Effective date: 29 September 2026 · Applies to the Android and iOS apps.</p>
+      <p>Effective date: 30 December 2026 · Applies to the Android and iOS apps.</p>
   <nav class="langs"><a href="#en">English</a><a href="#es">Español</a></nav>
     </div>
 </div>
@@ -38,9 +38,10 @@
 <main id="main" class="wrap page-body doc">
 <section class="lang" id="en">
 <h2>In short</h2>
-<p>Apps for Nextcloud is a client for <strong>your own Nextcloud server</strong>. Your data travels between
-your device and the server you choose, and nowhere else. The developer does not run any server for this
-app, and does not collect, receive, sell or share any of your data. There is no analytics, no advertising,
+<p>Apps for Nextcloud is a client for <strong>your own Nextcloud server</strong>. Your content travels between
+your device and the server you choose, and nowhere else. A few things, such as the images of the news and the
+maps, are loaded from other sites, and all of them are listed below. The developer does not run any server for
+this app, and does not collect, receive, sell or share any of your data. There is no analytics, no advertising,
 no crash reporting and no tracking.</p>
 
 <h2>What the app stores on your device</h2>
@@ -49,9 +50,11 @@ no crash reporting and no tracking.</p>
     Keystore–backed encrypted storage, and in the iOS Keychain. Your main account password is never stored:
     the app exchanges it for a Nextcloud app password, which you can revoke at any time from your server's
     security settings.</li>
-  <li><strong>A local copy of your content</strong> — notes, Deck boards and cards, bookmarks, and News feeds
-    and articles — so the app works offline. It lives in the app's private storage.</li>
-  <li><strong>Cached images</strong> and your app preferences (theme, colours, view options).</li>
+  <li><strong>A local copy of your content</strong> — notes, Deck boards and cards, bookmarks, News feeds and
+    articles, tasks, and Tripbook places and trips — so the app works offline. It lives in the app's private storage.
+    A trip you choose to keep on the device is stored with its photos and its maps.</li>
+  <li><strong>Cached images and pieces of map</strong>, and your app preferences (theme, colours, view
+    options).</li>
 </ul>
 <p>On Android, the app opts out of cloud backup and device-to-device transfer, so none of this is copied to
 Google Drive or to a new phone.</p>
@@ -59,13 +62,25 @@ Google Drive or to a new phone.</p>
 <h2>Who the app talks to</h2>
 <ul>
   <li><strong>Your Nextcloud server</strong>, and only the one you sign in to. All your notes, cards,
-    bookmarks and news go there, using the Nextcloud APIs.</li>
+    bookmarks, news, tasks, places and trips go there, using the Nextcloud APIs.</li>
   <li><strong>Websites that publish the news feeds you follow.</strong> In the News section, article images,
     thumbnails and feed icons are loaded directly from the sites that publish them. Those sites can see your
     IP address, as with any web browser, and apply their own privacy policies. The app sends them no account
     data, and it skips common tracking pixels.</li>
+  <li><strong>OpenFreeMap</strong>, only in Tripbook. The maps come from <code>tiles.openfreemap.org</code>. When
+    a screen shows a map, or when you keep a trip on the device, the app asks for the map of that area. OpenFreeMap
+    can see your IP address and that area, which may be where your places and trips are. It does not receive your
+    Nextcloud account, or the names, notes or photos of your places.
+    <a href="https://openfreemap.org/privacy/">OpenFreeMap's privacy policy</a>.</li>
+  <li><strong>Wikimedia Commons</strong>, only if you use “Fill in” in Tripbook and it suggests photos. Their
+    thumbnails are loaded from Wikimedia, which can see your IP address and which photos are shown. The photos you
+    choose are downloaded by your server.
+    <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia's privacy policy</a>.</li>
 </ul>
-<p>Links you open (a bookmark, an article, a link in a card) are handed to your browser.</p>
+<p>In Tripbook, addresses, routes, drive times and the text that “Fill in” writes are looked up by your server, not
+by the app. Which services your server asks is up to whoever runs it.</p>
+<p>Links you open (a bookmark, an article, a link in a card) are handed to your browser. If you open a place in
+your maps app, that app receives its name and location.</p>
 <p>If you connect to a server over plain <code>http://</code> instead of <code>https://</code>, your traffic
 is not encrypted. Use HTTPS whenever you can.</p>
 
@@ -74,15 +89,18 @@ is not encrypted. Use HTTPS whenever you can.</p>
   <li><strong>Camera</strong> — only to scan the sign-in QR code from your server. The image is processed on
     the device and never stored or sent anywhere. The permission is asked for only when you open the
     scanner.</li>
-  <li><strong>Network access</strong> — to reach your server.</li>
-  <li><strong>Files you pick</strong> (Android) — when you attach a file or paste an image into a Deck card,
-    it is uploaded to your server. The app has no access to your photos or files otherwise.</li>
+  <li><strong>Network access</strong> — to reach your server and the sites listed above.</li>
+  <li><strong>Files and photos you pick</strong> — when you attach a file or paste an image into a Deck card
+    (Android), or add a photo to a place in Tripbook, it is uploaded to your server. The app has no access to your
+    photos or files otherwise.</li>
 </ul>
+<p>The app never asks for your device's location.</p>
 
 <h2>Your data and your rights</h2>
 <p>Your content is stored on your Nextcloud server, and its privacy is governed by whoever runs that server —
 you, or your provider. Signing out deletes your content and your sign-in from the device; the app may
-remember your server address and username to make signing in again easier. Uninstalling the app removes
+remember your server address and username to make signing in again easier, and pieces of map you have already
+seen may stay in its cache. Uninstalling the app removes
 everything. To revoke the app's access, delete its app password from your Nextcloud security settings.</p>
 <p>Because the developer collects no data, there is nothing held by the developer to access, correct or
 delete.</p>
@@ -100,10 +118,11 @@ delete.</p>
 
 <section class="lang" id="es" lang="es">
 <h2>En resumen</h2>
-<p>Apps for Nextcloud es un cliente para <strong>tu propio servidor Nextcloud</strong>. Tus datos viajan entre tu
-dispositivo y el servidor que tú eliges, y a ningún otro sitio. El desarrollador no tiene ningún servidor para
-esta app y no recoge, recibe, vende ni comparte ninguno de tus datos. No hay analíticas, ni publicidad, ni
-informes de errores, ni rastreo.</p>
+<p>Apps for Nextcloud es un cliente para <strong>tu propio servidor Nextcloud</strong>. Tu contenido viaja entre tu
+dispositivo y el servidor que tú eliges, y a ningún otro sitio. Unas pocas cosas, como las imágenes de las noticias
+y los mapas, se cargan de otras webs, y todas están en la lista de más abajo. El desarrollador no tiene ningún
+servidor para esta app y no recoge, recibe, vende ni comparte ninguno de tus datos. No hay analíticas, ni
+publicidad, ni informes de errores, ni rastreo.</p>
 
 <h2>Qué guarda la app en tu dispositivo</h2>
 <ul>
@@ -111,10 +130,12 @@ informes de errores, ni rastreo.</p>
     almacenamiento cifrado respaldado por el Keystore de Android y en el Llavero de iOS. La contraseña
     principal de tu cuenta nunca se guarda: la app la cambia por una contraseña de aplicación de Nextcloud,
     que puedes revocar cuando quieras desde los ajustes de seguridad de tu servidor.</li>
-  <li><strong>Una copia local de tu contenido</strong> —notas, tableros y tarjetas de Deck, marcadores, y
-    fuentes y artículos de News— para que la app funcione sin conexión. Está en el almacenamiento privado de
-    la app.</li>
-  <li><strong>Imágenes en caché</strong> y tus preferencias de la app (tema, colores, opciones de vista).</li>
+  <li><strong>Una copia local de tu contenido</strong> —notas, tableros y tarjetas de Deck, marcadores, fuentes y
+    artículos de News, tareas, y lugares y viajes de Tripbook— para que la app funcione sin conexión. Está en el
+    almacenamiento privado de la app. Un viaje que decides guardar en el dispositivo se guarda con sus fotos y sus
+    mapas.</li>
+  <li><strong>Imágenes y trozos de mapa en caché</strong>, y tus preferencias de la app (tema, colores, opciones de
+    vista).</li>
 </ul>
 <p>En Android, la app queda fuera de la copia de seguridad en la nube y de la transferencia entre
 dispositivos: nada de esto se copia a Google Drive ni a un móvil nuevo.</p>
@@ -122,14 +143,26 @@ dispositivos: nada de esto se copia a Google Drive ni a un móvil nuevo.</p>
 <h2>Con quién se comunica la app</h2>
 <ul>
   <li><strong>Tu servidor Nextcloud</strong>, y sólo aquel en el que inicias sesión. Tus notas, tarjetas,
-    marcadores y noticias van ahí, mediante las API de Nextcloud.</li>
+    marcadores, noticias, tareas, lugares y viajes van ahí, mediante las API de Nextcloud.</li>
   <li><strong>Las webs que publican las fuentes de noticias que sigues.</strong> En News, las imágenes de los
     artículos, las miniaturas y los iconos de las fuentes se cargan directamente desde las webs que los
     publican. Esas webs pueden ver tu dirección IP, como con cualquier navegador, y aplican sus propias
     políticas de privacidad. La app no les envía ningún dato de tu cuenta y descarta los píxeles de rastreo
     más comunes.</li>
+  <li><strong>OpenFreeMap</strong>, sólo en Tripbook. Los mapas vienen de <code>tiles.openfreemap.org</code>. Cuando
+    una pantalla enseña un mapa, o cuando guardas un viaje en el dispositivo, la app pide el mapa de esa zona.
+    OpenFreeMap puede ver tu dirección IP y esa zona, que puede ser donde están tus lugares y tus viajes. No recibe
+    tu cuenta de Nextcloud, ni los nombres, las notas o las fotos de tus lugares.
+    <a href="https://openfreemap.org/privacy/">Política de privacidad de OpenFreeMap</a> (en inglés).</li>
+  <li><strong>Wikimedia Commons</strong>, sólo si usas «Rellenar» en Tripbook y te sugiere fotos. Sus miniaturas se
+    cargan desde Wikimedia, que puede ver tu dirección IP y qué fotos se enseñan. Las que eliges las descarga tu
+    servidor. <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Política de privacidad de
+    Wikimedia</a> (en inglés).</li>
 </ul>
-<p>Los enlaces que abres (un marcador, un artículo, un enlace en una tarjeta) se abren en tu navegador.</p>
+<p>En Tripbook, las direcciones, las rutas, los tiempos en coche y el texto que escribe «Rellenar» los busca tu
+servidor, no la app. A qué servicios pregunta tu servidor lo decide quien lo gestiona.</p>
+<p>Los enlaces que abres (un marcador, un artículo, un enlace en una tarjeta) se abren en tu navegador. Si abres un
+lugar en tu app de mapas, esa app recibe su nombre y su ubicación.</p>
 <p>Si te conectas a un servidor por <code>http://</code> en lugar de <code>https://</code>, el tráfico no va
 cifrado. Usa HTTPS siempre que puedas.</p>
 
@@ -138,15 +171,18 @@ cifrado. Usa HTTPS siempre que puedas.</p>
   <li><strong>Cámara</strong> — sólo para escanear el código QR de inicio de sesión de tu servidor. La imagen
     se procesa en el dispositivo y nunca se guarda ni se envía. El permiso se pide sólo al abrir el
     escáner.</li>
-  <li><strong>Acceso a la red</strong> — para conectar con tu servidor.</li>
-  <li><strong>Archivos que eliges</strong> (Android) — cuando adjuntas un archivo o pegas una imagen en una
-    tarjeta de Deck, se sube a tu servidor. Fuera de eso, la app no tiene acceso a tus fotos ni archivos.</li>
+  <li><strong>Acceso a la red</strong> — para conectar con tu servidor y con las webs de la lista anterior.</li>
+  <li><strong>Archivos y fotos que eliges</strong> — cuando adjuntas un archivo o pegas una imagen en una tarjeta de
+    Deck (Android), o añades una foto a un lugar de Tripbook, se sube a tu servidor. Fuera de eso, la app no tiene
+    acceso a tus fotos ni archivos.</li>
 </ul>
+<p>La app nunca pide la ubicación de tu dispositivo.</p>
 
 <h2>Tus datos y tus derechos</h2>
 <p>Tu contenido está en tu servidor Nextcloud, y su privacidad depende de quien lo gestiona: tú o tu
 proveedor. Al cerrar sesión se borran del dispositivo tu contenido y tu sesión; la app puede recordar la
-dirección del servidor y tu usuario para que vuelvas a entrar más rápido. Al desinstalar la app se borra todo.
+dirección del servidor y tu usuario para que vuelvas a entrar más rápido, y pueden quedar en su caché trozos de mapa
+que ya has visto. Al desinstalar la app se borra todo.
 Para retirarle el acceso, borra su contraseña de aplicación en los ajustes de seguridad de Nextcloud.</p>
 <p>Como el desarrollador no recoge ningún dato, no tiene nada tuyo que consultar, corregir o borrar.</p>
 

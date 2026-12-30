@@ -279,6 +279,33 @@
     });
   });
 
+  // Tasks: how many things of the suitcase are done.
+  var tasks = $("[data-tasks]");
+  if (tasks) {
+    var subtasks = $$(".subtasks input", tasks), tasksCount = $("[data-tasks-count]", tasks);
+    var countTasks = function () {
+      tasksCount.textContent = subtasks.filter(function (i) { return i.checked; }).length + " of " + subtasks.length;
+    };
+    tasks.addEventListener("change", countTasks);
+    countTasks();
+  }
+
+  // Tripbook: the photos of a day come forward.
+  var days = $("[data-days]"), trip = $("[data-trip]");
+  if (days && trip) {
+    days.hidden = false;
+    days.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      $$("button", days).forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+      $$(".print", trip).forEach(function (f) {
+        var all = b.dataset.day === "0", here = f.dataset.day === b.dataset.day;
+        f.classList.toggle("is-here", !all && here);
+        f.classList.toggle("is-away", !all && !here);
+      });
+    });
+  }
+
   /* ---------- Shapes ----------
    * Polar outlines sampled at the same angles, so any two can be blended point by point.
    * Names follow the app's ExpressiveShape set (Home tiles: rest shape -> pressed shape). */
